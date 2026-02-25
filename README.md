@@ -1,0 +1,2 @@
+# proekt
+Zor qnaqadir proekt
